@@ -1,0 +1,51 @@
+name: berkane_survey
+description: Application mobile d'évaluation des services - Commune de Berkane
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.5.0
+  image_picker: ^1.1.2
+  geolocator: ^14.0.0
+  path_provider: ^2.1.3
+  url_launcher: ^6.2.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/home/
+
+  # Police Tajawal : placer les fichiers dans assets/fonts/ puis décommenter ce bloc.
+  # fonts:
+  #   - family: Tajawal
+  #     fonts:
+  #       - asset: assets/fonts/Tajawal-Regular.ttf
+  #       - asset: assets/fonts/Tajawal-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Tajawal-Bold.ttf
+  #         weight: 700
+  #       - asset: assets/fonts/Tajawal-ExtraBold.ttf
+  #         weight: 800
+
+# Icône de l'application : flutter pub run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/app_icon.png
+  remove_alpha_ios: true
+  adaptive_icon_background: "#FFF5E9"
+  adaptive_icon_foreground: assets/icon/app_icon_foreground.png
