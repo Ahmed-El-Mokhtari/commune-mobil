@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
 import 'theme.dart';
-import 'views/splash_view.dart';
+import 'views/splash/SplashView.dart';
 
 void main() {
   runApp(const BerkaneApp());

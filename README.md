@@ -3,8 +3,8 @@ Cette application est réalisée uniquement dans le cadre d’un TP pédagogique
 
 # Berkane — Services numériques de la Commune (Flutter)
 
-Application mobile 100 % frontend (sans backend) : تقييم الخدمات · الإعلانات · الشكايات · التبليغات.
-Les demandes et les réponses au questionnaire sont enregistrées **uniquement sur l'appareil**.
+Application mobile 100 % frontend (sans backend) : تقييم الخدمات · الإعلانات · الجماعة.
+Les réponses au questionnaire sont enregistrées **uniquement sur l'appareil**.
 
 ## Mise en route (prototype de démonstration)
 1. `flutter create --platforms=android,ios .` (le projet ne contient pas les dossiers android/ios)
